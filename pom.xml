@@ -5,9 +5,9 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>team1</groupId>
-    <artifactId>201FinalProject</artifactId>
+    <artifactId>FinalProject</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>201FinalProject</name>
+    <name>FinalProject</name>
     <packaging>war</packaging>
 
     <properties>
